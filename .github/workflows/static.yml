@@ -1,0 +1,28 @@
+name: Publish Miaoyou Web
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/static.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Verify and unpack v48
+        run: |
+          curl --fail --location --retry 3 --output web.zip https://github.com/zxfbear-lab/miaoyou/releases/download/v48/Miaoyou-v48-iPhone-Web.zip
+          echo 'aa36c759b7b37a788e7f31c0db7e2b769d6568f15ac04c9350cb72f7477a3f58  web.zip' | sha256sum --check
+          unzip -q web.zip -d site
+          test -s site/index.html && test -s site/sw.js
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: publish
+        uses: actions/deploy-pages@v4
