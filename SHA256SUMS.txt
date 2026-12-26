@@ -1,0 +1,3 @@
+eaab90fa2f11c76f8ac16a9d44025c0a1eaa87eee458d9c03364abf62d430b51  Miaoyou-v48-Android.apk
+855e2bd2aea4e1aec146d90466c297ed17563df59e59f7b71827bbb85db29acf  Miaoyou-v48-Desktop.zip
+aa36c759b7b37a788e7f31c0db7e2b769d6568f15ac04c9350cb72f7477a3f58  Miaoyou-v48-iPhone-Web.zip
