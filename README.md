@@ -34,9 +34,9 @@
 
 不想安装应用，可以直接用网页版。v48 安卓安装包仅声明麦克风权限，用于跟读和口语练习。听课不需要打开麦克风。系统或浏览器提供的语音识别可能联网，详见[隐私说明](PRIVACY.md)。
 
-请从[官方发布页](https://github.com/zxfbear-lab/miaoyou/releases/tag/v48)下载，保留设备的安全检查。如果系统提示风险，请暂停安装。下方可按文件指纹查询第三方记录。没有记录或未检出风险都不代表安全保证。
+请从[官方发布页](https://github.com/zxfbear-lab/miaoyou/releases/tag/v48)下载，保留设备的安全检查。如果系统提示风险，请暂停安装。本次 VirusTotal 整包扫描中，64 个安全引擎均未将 v48 APK 标记为恶意。此结果仅对应下方指纹，不代表包内每个文件都单独受检，也不保证绝对安全。
 
-[查询 VirusTotal 检测记录](https://www.virustotal.com/gui/file/eaab90fa2f11c76f8ac16a9d44025c0a1eaa87eee458d9c03364abf62d430b51/detection) · [三个发行包的 SHA-256](SHA256SUMS.txt)
+[查看 VirusTotal 检测报告 · 0/64](https://www.virustotal.com/gui/file/eaab90fa2f11c76f8ac16a9d44025c0a1eaa87eee458d9c03364abf62d430b51/detection) · [三个发行包的 SHA-256](SHA256SUMS.txt)
 
 <details>
 <summary>核对 v48 安卓安装包和签名</summary>
